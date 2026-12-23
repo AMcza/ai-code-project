@@ -1,0 +1,36 @@
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Java
+target/
+*.class
+*.jar
+*.war
+*.ear
+
+# Node
+node_modules/
+dist/
+
+# Logs
+logs/
+*.log
+
+# Runtime generated files
+cmm-ai-code-backtend/tmp/code_output/
+cmm-ai-code-backtend/tmp/code_deploy/
+cmm-ai-code-backtend/tmp/screenshots/
+cmm-ai-code-backtend/.metadata/
+cmm-ai-code.zip
+
+# Environment / secrets
+application-local.yaml
+.env
+.env.*
+!.env.example

@@ -1,0 +1,47 @@
+# 复制本文件为 application-local.yaml 并填写真实配置
+# application-local.yaml 已被 .gitignore 忽略，请勿提交真实密钥
+
+# AI 模型配置（OpenAI 兼容接口，默认使用 DeepSeek）
+langchain4j:
+  open-ai:
+    chat-model:
+      base-url: https://api.deepseek.com
+      api-key: your-deepseek-api-key
+      model-name: deepseek-chat
+      max-tokens: 8192
+      log-requests: false
+      log-responses: false
+    streaming-chat-model:
+      base-url: https://api.deepseek.com
+      api-key: your-deepseek-api-key
+      model-name: deepseek-chat
+      max-tokens: 8192
+      log-requests: false
+      log-responses: false
+    # 推理模型配置（Vue 项目生成）
+    # 注意：ReasoningStreamingChatModelConfig 中固定使用 deepseek-reasoner
+    reasoning-streaming-chat-model:
+      base-url: https://api.deepseek.com
+      api-key: your-deepseek-api-key
+      model-name: deepseek-reasoner
+      max-tokens: 8192
+      temperature: 0.1
+      log-requests: false
+      log-responses: false
+    # 智能路由模型配置（用于判断代码生成类型，可替换为其他 OpenAI 兼容模型）
+    routing-chat-model:
+      base-url: https://dashscope.aliyuncs.com/compatible-mode/v1
+      api-key: your-routing-model-api-key
+      model-name: qwen-turbo
+      max-tokens: 100
+      log-requests: false
+      log-responses: false
+
+# 腾讯云 COS 对象存储（应用封面、网页截图上传）
+cos:
+  client:
+    host: https://your-bucket-1250000000.cos.ap-guangzhou.myqcloud.com
+    secretId: your-secret-id
+    secretKey: your-secret-key
+    region: ap-guangzhou
+    bucket: your-bucket-1250000000
